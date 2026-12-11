@@ -1586,7 +1586,7 @@
     if (expanded) {
       more.classList.remove('expanded');
       btn.setAttribute('aria-expanded', 'false');
-      if (btnText) btnText.textContent = 'Show 6 more projects';
+      if (btnText) btnText.textContent = 'Show 7 more projects';
     } else {
       more.classList.add('expanded');
       btn.setAttribute('aria-expanded', 'true');
